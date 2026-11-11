@@ -68,6 +68,8 @@ https://www.youtube.com/watch?app=desktop&v=HqF1rmvA2iE&t=400s&pp=0gcJCUEMAYcqIY
 * Re-pair using the account id for pxplay.
 
 ## Getting updates for games (macos, nov 2026, not fully working on ps5 yet):
+## IGNORE NOTES AND USE APP!
+-- https://theghostonline.dev/theghostonline/PS5-Game-Updater
 1. Install Homebrew and also Curl
 2. get fetchpkg and extract file for a folder
 3. we will use this website to get the json files (CRC links): https://www.prosperopatches.com/
