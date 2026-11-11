@@ -67,7 +67,7 @@ https://www.youtube.com/watch?app=desktop&v=HqF1rmvA2iE&t=400s&pp=0gcJCUEMAYcqIY
 * Reboot PS5
 * Re-pair using the account id for pxplay.
 
-## Getting updates for games (macos, nov 2026):
+## Getting updates for games (macos, nov 2026, not fully working on ps5 yet):
 1. Install Homebrew and also Curl
 2. get fetchpkg and extract file for a folder
 3. we will use this website to get the json files (CRC links): https://www.prosperopatches.com/
@@ -75,6 +75,7 @@ https://www.youtube.com/watch?app=desktop&v=HqF1rmvA2iE&t=400s&pp=0gcJCUEMAYcqIY
 5. right click on CRC and copy link. remove the .crc extension and use .json
 6. in terminal where fetchpkg is installed, use a command like such: ./fetchpkg http://url-to-the-json.json/
 7. it will download then merge the patch into a pkg we can then install via ps5upload
+8. NOTE: so far the updates i've made have locked the game. looking into possible backport requirements (i'm on 11.20 firmware)
 
 ## Game File Formats Explained:
 ## per reddit post 
