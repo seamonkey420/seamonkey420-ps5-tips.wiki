@@ -5,7 +5,7 @@ This is just a page of my notes and tips and guides on doing things w/the ps5 an
 ## Basic Overview and YT Guide (modded warfare):
 https://www.youtube.com/watch?app=desktop&v=HqF1rmvA2iE&t=400s&pp=0gcJCUEMAYcqIYzv&ra=m
 
-## PS5 Jailbreak Step By Step:
+## PS5 JB Step By Step (general):
 1. Go to PS5 Settings, disable all Software Update feature while in Standby and auto downloading.
     1. Clear Cookies and Website Data
     2. Be sure other auto upload of save data or downloads is disabled too!
