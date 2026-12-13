@@ -103,3 +103,5 @@ The rule of thumb:
 Most other formats are just a rabbit hole that'll have you spending hours troubleshooting why game X isn't working or is broken.
 Tool recommendation:
 Here's a tool that can help you work with zstd (a relatively new format): https://github.com/quer3q/ampr-emu-ng
+
+[No Man's Sky Save File Transferring](https://github.com/seamonkey420/seamonkey420-ps5-tips/wiki/No-Man's-Sky-Save-Data-Transferring-from-Steam-to-PS5-JB)
