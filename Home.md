@@ -21,25 +21,29 @@ https://www.youtube.com/watch?app=desktop&v=HqF1rmvA2iE&t=400s&pp=0gcJCUEMAYcqIY
 7. This will now load the Payload Manager
     1. Go to Manage Payloads, download these ones:
         * Webkit Autoloader Installer
-        * ps5upload
-        * kstuff lite
-        * ShadowMountPlus
         * elfdr (needed for ps5upload, put above it in order of autoload)
-        * elf arsenal (needed for remoteplay/psn id registering)
+        * ps5upload
+        * kstuff lite / kstuff-ng (using this w/11.20)
+        * ShadowMountPlus (needed for emulators to have usb0/1 access)
+        * nanodns (blocks psn updates, sony servers, etc; set local dns to 127.0.0.1 for network)
+
+          (prev used, old)
+        * elf arsenal (only needed for remoteplay/psn id registering, use ps5upload method instead)
         * a53_ppr_install_fast.elf (hard to find, needed or else games will not load; go blank screen and freeze ps5)
             * needed this after i reset my ps5!!! prior to did not need this, must have had a legacy digital license or something?? 11/7/26
     2. Go to Autoload section
         1. Enable Autoload for:
-            1. kstuff life
-            2. ShadowMountPlus
-            3. elfdr
-            4. ps5uploadhelper
-            5. a53_ppr_install_fast
+            1. elfdr
+            2. kstuff-ngS
+            3. ShadowMountPlus
+            4. nanodns
+            5. ps5upload helper
+            6. prospero patcher
     3. Go back to Dashboard 
         1. Install Webkit Autoloader Installer
         2. This will add homescreen item in Media to load jailbreak! App name: Webkit Autoloader
 8. PS5 is now jailbroken w/webkit autoloader locally installed!
-9. Use Prospero store for apps/emulators/utilities
+9. Use Prospero store / Recomp store for apps/emulators/utilities
 10. Use the Webkit Autoloader app to re-enable JB after reboot.  Do not need to rerun after suspending PS5.
 
 ## Installing/Loading Games (best way):
@@ -55,7 +59,7 @@ https://www.youtube.com/watch?app=desktop&v=HqF1rmvA2iE&t=400s&pp=0gcJCUEMAYcqIY
 * ShadowMountPlus - needed to mount backups/bypass license (required)
 * elfdr - used with ps5upload, put above ps5upload in autoloader options
 * prospero store - preinstalled w/JB, app / homebrew store (required)
-* elf arsenal - psn id / remoteplay fixer
+* elf arsenal - psn id / remoteplay fixer (only needed one time??)
 
 ## Remote Play Setup/Activating PSN ID:
 * Restore account id and info in PS5Upload
@@ -67,8 +71,13 @@ https://www.youtube.com/watch?app=desktop&v=HqF1rmvA2iE&t=400s&pp=0gcJCUEMAYcqIY
 * Reboot PS5
 * Re-pair using the account id for pxplay.
 
-## Getting updates for games (macos, nov 2026, not fully working on ps5 yet):
-## IGNORE NOTES AND USE APP!
+
+## [My Emulator Notes (Dec 2026)](https://github.com/seamonkey420/seamonkey420-ps5-tips/wiki/My-Emulator-Notes)
+
+## [No Man's Sky Save File Transferring](https://github.com/seamonkey420/seamonkey420-ps5-tips/wiki/No-Man's-Sky-Save-Data-Transferring-from-Steam-to-PS5-JB)
+
+## TEST: Trying to get updates for games 
+## (macos, nov 2026, not working on ps5 yet):
 -- https://theghostonline.dev/theghostonline/PS5-Game-Updater
 1. Install Homebrew and also Curl
 2. get fetchpkg and extract file for a folder
@@ -104,6 +113,9 @@ Most other formats are just a rabbit hole that'll have you spending hours troubl
 Tool recommendation:
 Here's a tool that can help you work with zstd (a relatively new format): https://github.com/quer3q/ampr-emu-ng
 
-## [My Emulator Notes (Dec 2026)](https://github.com/seamonkey420/seamonkey420-ps5-tips/wiki/My-Emulator-Notes)
 
-## [No Man's Sky Save File Transferring](https://github.com/seamonkey420/seamonkey420-ps5-tips/wiki/No-Man's-Sky-Save-Data-Transferring-from-Steam-to-PS5-JB)
+## TEST: Having extended storage partition and exfat partition (homebrew/roms) on one harddrive
+
+Currently am testing partitioning 2tb external drive into two partitions. first partition used in ps5 as extended storage for ps4 games, 2nd partiton used for homebrew, roms, recomps, etc.
+
+Results: 
