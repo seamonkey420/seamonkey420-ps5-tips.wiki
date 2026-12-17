@@ -28,8 +28,7 @@ https://www.youtube.com/watch?app=desktop&v=HqF1rmvA2iE&t=400s&pp=0gcJCUEMAYcqIY
         * nanodns (blocks psn updates, sony servers, etc; set local dns to 127.0.0.1 for network)
         * (prev used, old)
         * elf arsenal (only needed for remoteplay/psn id registering, use ps5upload method instead)
-        * a53_ppr_install_fast.elf (hard to find, needed or else games will not load; go blank screen and freeze ps5)
-        *   not needed this after i reset my ps5!!! prior to did not need this, must have had a legacy digital license or something?? 11/7/26
+        * a53_ppr_install_fast.elf (hard to find, needed or else games will not load; go blank screen and freeze ps5; not needed this after i reset my ps5!!! prior to did not need this, must have had a legacy digital license or something?? 11/7/26)
     2. Go to Autoload section
         1. Enable Autoload for:
             1. elfdr
